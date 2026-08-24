@@ -11,3 +11,11 @@
 **Quem mantém:** Valentino Arturo Crosara do Valle (@cremad777) · dupla com João Pedro Cineli · Link School of Business, Tecnologia II, turma 3B.
 
 > Produto real em produção: [agrosafradar.com.br](https://agrosafradar.com.br)
+
+## Status do projeto (Tech II)
+
+- [x] PRD v1.1 e design.md na raiz
+- [x] Landing no GitHub Pages (`docs/`)
+- [x] Segredos protegidos (`.gitignore` cobre `.env`)
+- [ ] App v1 do Replit versionado (próximo commit)
+- [ ] Board no Linear com issues do PRD vinculadas a PRs
