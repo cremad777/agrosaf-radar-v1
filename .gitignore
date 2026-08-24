@@ -1,0 +1,15 @@
+# Segredos — nunca versionar chaves (critério eliminatório da disciplina e bom senso)
+.env
+.env.*
+*.pem
+
+# Dependências e builds
+node_modules/
+dist/
+build/
+.next/
+
+# Sistema e editor
+.DS_Store
+.vscode/
+*.log
