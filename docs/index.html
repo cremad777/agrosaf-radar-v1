@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AGROSAF Radar — v1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --primary:#206F4A; --primary-ink:#F6F9F7; --surface:#F9FAFA; --card:#FFFFFF;
+    --text:#0E1B16; --muted:#60766F; --accent:#CEA23B; --danger:#EF4444; --warning:#F5C518;
+    --border:#DBE5E0;
+  }
+  *{box-sizing:border-box} body{margin:0;background:var(--surface);color:var(--text);
+    font:16px/1.55 "DM Sans",system-ui,sans-serif;padding:48px 24px}
+  h1,h2{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;margin:0}
+  .wrap{max-width:880px;margin:0 auto}
+  .eyebrow{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  h1{font-size:clamp(30px,5vw,44px);margin:.2em 0 .3em} h1 .gold{color:var(--accent)}
+  .lead{color:var(--muted);max-width:60ch}
+  .cta{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;margin:18px 12px 0 0;
+    border-radius:12px;background:var(--primary);color:var(--primary-ink);font-weight:500;text-decoration:none}
+  .cta.ghost{background:transparent;border:1.5px solid var(--border);color:var(--text)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:40px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px}
+  .card h2{font-size:18px;color:var(--primary);margin-bottom:8px}
+  .card p{margin:0;font-size:14.5px;color:var(--text)}
+  .pill{display:inline-block;font-size:12px;font-weight:500;border-radius:9999px;padding:3px 10px;margin-bottom:10px}
+  .pill.warn{background:#FDF3CD;color:#8A6D00} .pill.dang{background:#FDE2E2;color:#B91C1C}
+  footer{margin-top:56px;font-size:13px;color:var(--muted)}
+  footer a{color:var(--primary)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="eyebrow">Tech II · Link School · Projeto da disciplina</span>
+  <h1>AGROSAF Radar — <span class="gold">v1</span></h1>
+  <p class="lead">Vigilância por satélite para propriedades rurais: a cada 5 dias uma nova imagem é comparada
+  com a anterior e qualquer mudança — desmatamento, construção, movimentação de terra, invasão — vira um
+  alerta no ponto exato do mapa, com evidência de antes e depois.</p>
+  <a class="cta" href="https://agrosafradar.com.br">Produto em produção</a>
+  <a class="cta ghost" href="../PRD.md">PRD</a>
+  <a class="cta ghost" href="../design.md">design.md</a>
+
+  <div class="grid">
+    <div class="card">
+      <span class="pill warn">amarelo = detecção</span>
+      <h2>Mapa de alertas</h2>
+      <p>O polígono da propriedade com cada alerta marcado no lugar certo. Amarelo aguarda confirmação;
+      vermelho é confirmado por nova passagem do satélite.</p>
+    </div>
+    <div class="card">
+      <span class="pill dang">vermelho = confirmado</span>
+      <h2>Antes e depois</h2>
+      <p>Todo alerta traz as duas fotos lado a lado, com datas — o dono confere com os próprios olhos
+      antes de acionar alguém. Alerta validado em campo (Palmas/TO) bateu com a vistoria presencial.</p>
+    </div>
+    <div class="card">
+      <span class="pill" style="background:#E4F0EA;color:#1E5C3F">sem visita técnica</span>
+      <h2>Cadastro pela matrícula</h2>
+      <p>O produtor envia a matrícula ou o memorial em PDF e o mapa da propriedade é desenhado
+      automaticamente. Diagnóstico dos últimos 24 meses incluído.</p>
+    </div>
+  </div>
+
+  <footer>
+    Valentino Arturo Crosara do Valle · João Pedro Cineli — Tecnologia II, turma 3B ·
+    <a href="https://github.com/cremad777/agrosaf-radar-v1">repositório no GitHub</a>
+  </footer>
+</div>
+</body>
+</html>
