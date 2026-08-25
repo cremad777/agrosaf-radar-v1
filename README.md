@@ -8,6 +8,6 @@
 
 **O que precisa:** Node.js 18+; nenhuma chave de API é versionada — segredos ficam em `.env` (ver `.gitignore`).
 
-**Quem mantém:** Valentino Arturo Crosara do Valle (@cremad777) · dupla com João Pedro Cineli · Link School of Business, Tecnologia II, turma 3B.
+**Quem mantém:** Valentino Arturo Crosara do Valle (@cremad777) · dupla com Bruno · Link School of Business, Tecnologia II, turma 3B.
 
 > Produto real em produção: [agrosafradar.com.br](https://agrosafradar.com.br)
